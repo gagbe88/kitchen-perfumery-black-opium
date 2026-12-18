@@ -25,5 +25,8 @@ the first week, one week of rest, and a 24 hour patch test before wear.
 python3 main.py
 ```
 
-The script prints the recipe, its character count, the ingredient gram sum, the
-stated total, and which of the eight notes are present.
+The script prints the recipe, then a pass or fail line for each self check: the
+character gate including the trailing newline, the target length, the ingredient
+gram sum against the stated total, the smallest weighed line against the 0.1 g
+floor, every line landing on a 0.1 g scale step, the fragrance share against 20
+percent, and coverage of the eight notes. It exits nonzero if any check fails.
